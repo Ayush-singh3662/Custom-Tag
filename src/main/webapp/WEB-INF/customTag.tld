@@ -1,0 +1,11 @@
+<taglib>
+    <tlibversion>2.0</tlibversion>
+    <jspversion>2.0</jspversion>
+    <shortname>userInformation</shortname>
+    <info>This library displays the user information</info>
+    <uri>http://ayush.com</uri>
+    <tag>
+        <name>displayUser</name>
+        <tagclass>com.ayush.jsp.customtags.ResultHandler</tagclass>
+    </tag>
+</taglib>
